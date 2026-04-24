@@ -186,9 +186,9 @@
 		}
 
 		.viz-ready__rail {
-			top: 1.1rem;
-			bottom: 1.1rem;
-			left: calc(50% - 1px);
+			top: 0.5rem;
+			bottom: 0.5rem;
+			left: calc(0.4rem + 6px);
 			right: auto;
 			width: 2px;
 			height: auto;
@@ -198,6 +198,11 @@
 				color-mix(in srgb, var(--pillar-1-fg) 50%, var(--pillar-2-fg)),
 				var(--pillar-2-fg)
 			);
+			z-index: 0;
+		}
+
+		.viz-ready__dot {
+			z-index: 1;
 		}
 
 		.viz-ready__stop {

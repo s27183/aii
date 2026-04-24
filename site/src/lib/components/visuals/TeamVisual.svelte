@@ -7,7 +7,7 @@
 			perEngagement: 'Per-engagement',
 			triggered: 'Triggered by workload',
 			buildCrew: 'Engagement build crew',
-			buildCrewNote: 'per Pillar-2 build · priced into the engagement',
+			buildCrewNote: 'per Pillar-2 build · led by the triggered PO · priced into the engagement',
 			roles: {
 				lead: {
 					title: 'AI Lead',
@@ -17,7 +17,7 @@
 				dev: {
 					title: 'Agentic AI Dev',
 					who: 'BigSmall-seconded',
-					note: 'full-time · carries PO role'
+					note: 'full-time · full-stack engineering'
 				},
 				arch: {
 					title: 'Software Architect',
@@ -26,7 +26,7 @@
 				}
 			},
 			triggers: [
-				{ label: 'Product Owner', trigger: 'any Pillar-2 signed' },
+				{ label: 'Product Owner', trigger: 'any Pillar-2 signed · leads build crew' },
 				{ label: '2nd Agentic Dev', trigger: 'instrument-gen bottleneck' },
 				{ label: 'KB Curation Lead', trigger: '2+ instruments on cadence' },
 				{ label: 'Deployment Eng.', trigger: '2+ concurrent deploys' },
@@ -43,7 +43,7 @@
 			perEngagement: 'Theo dự án',
 			triggered: 'Theo trigger khối lượng',
 			buildCrew: 'Đội build theo dự án',
-			buildCrewNote: 'mỗi build Trụ cột 2 · tính vào dự án',
+			buildCrewNote: 'mỗi build Trụ cột 2 · do PO triggered dẫn · tính vào dự án',
 			roles: {
 				lead: {
 					title: 'AI Lead',
@@ -53,7 +53,7 @@
 				dev: {
 					title: 'Agentic AI Dev',
 					who: 'BigSmall cử',
-					note: 'toàn thời gian · kiêm PO'
+					note: 'toàn thời gian · kỹ thuật full-stack'
 				},
 				arch: {
 					title: 'Software Architect',
@@ -62,7 +62,7 @@
 				}
 			},
 			triggers: [
-				{ label: 'Product Owner', trigger: 'ký bất kỳ Trụ cột 2' },
+				{ label: 'Product Owner', trigger: 'ký bất kỳ Trụ cột 2 · dẫn đội build' },
 				{ label: 'Dev thứ 2', trigger: 'nghẽn sinh instrument' },
 				{ label: 'KB Curation', trigger: '2+ instrument theo chu kỳ' },
 				{ label: 'Deployment Eng.', trigger: '2+ deploy song song' },
