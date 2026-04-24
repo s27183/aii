@@ -31,10 +31,4 @@
 		letter-spacing: 0.04em;
 		font-size: 0.74rem;
 	}
-
-	@media (max-width: 520px) {
-		.icon-btn__label {
-			display: none;
-		}
-	}
 </style>

@@ -9,16 +9,9 @@
 </script>
 
 <header class="topbar">
-	<a class="topbar__brand" href="/">
+	<a class="topbar__brand" href="/" onclick={() => app.closeSection()}>
 		<span class="topbar__brand-mark">AI</span>
-		<span>
-			<span class="topbar__title">
-				{app.lang === 'en' ? 'AI Plan' : 'Kế hoạch AI'}
-			</span>
-			<span class="topbar__title-sub" style="display: block">
-				{t.heroKicker}
-			</span>
-		</span>
+		<span class="topbar__title">{t.planTitle}</span>
 	</a>
 
 	<div class="topbar__spacer"></div>

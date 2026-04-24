@@ -18,10 +18,7 @@
 					if (t !== 'dark' && t !== 'light') t = 'light';
 					document.documentElement.dataset.theme = t;
 					var l = localStorage.getItem('aiplan-lang');
-					if (l !== 'en' && l !== 'vi') {
-						var nav = (navigator.language || '').toLowerCase();
-						l = nav.indexOf('vi') === 0 ? 'vi' : 'en';
-					}
+					if (l !== 'en' && l !== 'vi') l = 'en';
 					document.documentElement.lang = l;
 				} catch (e) {}
 			})();
