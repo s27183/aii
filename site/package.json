@@ -1,0 +1,31 @@
+{
+	"name": "site",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"sync:docs": "mkdir -p static/downloads && cp ../docs/ai-venture-plan.docx ../docs/ai-venture-plan-vi.docx static/downloads/",
+		"predev": "npm run sync:docs",
+		"dev": "vite dev",
+		"prebuild": "npm run sync:docs",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-static": "^3.0.10",
+		"@sveltejs/kit": "^2.57.0",
+		"@sveltejs/vite-plugin-svelte": "^7.0.0",
+		"svelte": "^5.55.2",
+		"svelte-check": "^4.4.6",
+		"typescript": "^6.0.2",
+		"vite": "^8.0.7"
+	},
+	"dependencies": {
+		"@types/markdown-it": "^14.1.2",
+		"github-slugger": "^2.0.0",
+		"markdown-it": "^14.1.1"
+	}
+}
