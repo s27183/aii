@@ -396,7 +396,13 @@ The plan names the expansion roles in probable order of need. Each is triggered 
 5. **Backend Engineer for Pillar 2** — triggered on the second Pillar-2 engagement. The reference architecture and component library are designed to be specialised by a backend engineer distinct from the agentic dev.
 6. **Security / Privacy Engineer** — formally a shared hire with the cybersecurity company or a deepening integration of their existing staff into the AI venture's delivery cadence. Triggered when a regulated-industry engagement (bank, insurer, public sector) is signed.
 
-### 6.5 Training cadence
+### 6.5 Engagement build crews
+
+Beyond the standing team and the triggered expansion roles, each Pillar-2 engagement pulls in a project-specific build crew — short-term contractors hired for that engagement's build window, priced into the engagement's cost basis (section 7.5), and discharged when the engagement ships. Bằng's QS quote illustrates the pattern: alongside the AI Lead and the Software Architect, the quote budgets a Product Owner (6 months), two developers (4 months), and one QC engineer (4 months). The PO in this line item is the permanent venture PO whose hiring is triggered by the Pillar-2 signing (section 6.3); the two developers and the QC engineer are not standing venture headcount — they are per-engagement contractors drawn in for that specific Pillar-2 build.
+
+The distinction matters for three reasons. First, cost physics: the dev-team line in section 7.5 is variable and scales with engagement scope, not with the venture's standing baseline. Second, hiring load: the AI Lead and the dedicated PO carry the crew-assembly work; the build-crew roles are not additional permanent hires on the venture's books. Third, what "the AI venture" actually is: a tight standing core — two permanent staff plus a per-engagement architect — that scales per-engagement via short-term build crews. That structure is what keeps the venture's operating baseline low and the Pillar-2 cost model credible as engagements scale.
+
+### 6.6 Training cadence
 
 The AI Lead carries a structural training responsibility: every new hire and every cross-venture collaborator spends structured time on the twelve-property discipline, the rendering contract, the validator, and the connector-library patterns. Training is not an onboarding checkbox; it is a weekly cadence for the first three months of any new hire's tenure. This consumes Sơn's attention budget and is accounted for in the cost model.
 

@@ -3,6 +3,7 @@
 	import { app } from '$lib/stores.svelte';
 	import { docs, uiStrings } from '$lib/content';
 	import Icon from './Icon.svelte';
+	import SectionVisual from './SectionVisual.svelte';
 	import { onMount, tick } from 'svelte';
 
 	const t = $derived(uiStrings[app.lang]);
@@ -78,6 +79,7 @@
 		</header>
 
 		<div class="modal__body prose" bind:this={bodyEl}>
+			<SectionVisual {section} />
 			{@html section.html}
 		</div>
 

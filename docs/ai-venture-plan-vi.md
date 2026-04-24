@@ -396,7 +396,13 @@ Kế hoạch nêu tên các vai trò mở rộng theo thứ tự khả năng c�
 5. **Backend Engineer cho Trụ cột 2** — kích hoạt ở dự án Trụ cột 2 thứ hai. Kiến trúc tham chiếu và thư viện component được thiết kế để được đặc biệt hoá bởi một backend engineer khác với agentic dev.
 6. **Security / Privacy Engineer** — chính thức là một lần tuyển chia sẻ với công ty Cybersecurity hoặc một sự tích hợp sâu hơn nhân sự hiện có của họ vào nhịp bàn giao của công ty AI. Kích hoạt khi một dự án ngành được quy định (ngân hàng, bảo hiểm, khu vực công) được ký.
 
-### 6.5 Nhịp đào tạo
+### 6.5 Đội build theo dự án
+
+Ngoài đội ngũ thường trực và các vai trò mở rộng kích hoạt theo trigger, mỗi dự án Trụ cột 2 còn rút vào một đội build riêng cho dự án — các contractor ngắn hạn được thuê cho chu kỳ build của dự án đó, tính vào cơ sở chi phí của dự án (mục 7.5), và rời đi khi dự án ship. Báo giá QS của Bằng minh hoạ mô thức này: ngoài AI Lead và Software Architect, báo giá dự toán một Product Owner (6 tháng), hai developer (4 tháng), và một QC (4 tháng). PO trong dòng ngân sách này là PO thường trực của công ty mà việc tuyển được kích hoạt bởi trigger ký dự án Trụ cột 2 (mục 6.3); hai developer và QC không phải headcount thường trực của công ty — họ là các contractor theo dự án, rút vào cho build Trụ cột 2 cụ thể đó.
+
+Sự phân biệt này quan trọng vì ba lý do. Thứ nhất, vật lý chi phí: dòng dev-team ở mục 7.5 là biến phí và tỷ lệ với phạm vi dự án, không tỷ lệ với baseline thường trực của công ty. Thứ hai, tải tuyển dụng: AI Lead và PO thường trực mang trách nhiệm tập hợp đội build; các vai trò build-crew không phải các lần tuyển thường trực bổ sung trên sổ sách công ty. Thứ ba, "công ty AI" thực sự là gì: một core thường trực chặt — hai nhân sự thường trực cộng với một architect theo dự án — có khả năng mở rộng theo dự án qua các đội build ngắn hạn. Cấu trúc đó là điều giữ baseline vận hành của công ty ở mức thấp và mô hình chi phí Trụ cột 2 đáng tin cậy khi dự án mở rộng.
+
+### 6.6 Nhịp đào tạo
 
 AI Lead mang một trách nhiệm đào tạo cấu trúc: mỗi lần tuyển mới và mỗi cộng tác viên cross-venture dành thời gian có cấu trúc cho kỷ luật 12 thuộc tính, rendering contract, validator, và các mô thức thư viện connector. Đào tạo không phải là một ô onboarding cần tick; đó là một nhịp hàng tuần trong ba tháng đầu tiên nhiệm kỳ của bất kỳ lần tuyển mới nào. Nó tiêu thụ ngân sách chú ý của Sơn và được tính trong mô hình chi phí.
 
