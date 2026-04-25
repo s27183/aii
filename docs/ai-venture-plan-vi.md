@@ -25,12 +25,12 @@ Biểu đồ và bảng dưới đây tóm tắt cấu trúc của kế hoạch.
 | Trường | Nội dung |
 | --- | --- |
 | **Phạm vi kế hoạch này** | Tính khả thi về AI của việc xây dựng công cụ AI tác tử (Trụ cột 1) và hệ thống AI tác tử (Trụ cột 2) cho doanh nghiệp và cơ quan nhà nước tại Việt Nam, với bối cảnh: đội ngũ, hai phiên bản tham chiếu đã chạy thực tế (Mindgap, ATP), và năng lực Cybersecurity + IoT của Trung tâm Đổi mới Sáng tạo. Nhu cầu thị trường và chiến lược giá thuộc phạm vi kế hoạch kinh doanh, không thuộc kế hoạch này. |
-| **Khung định hình** | Một dòng sản phẩm duy nhất ở hai mức độ hạ tầng. Công cụ Trụ cột 1 nâng cấp lên hệ thống Trụ cột 2 khi quy mô hoặc yêu cầu quản trị vượt khỏi giới hạn phía client. |
+| **Khung định hình** | Một dòng sản phẩm duy nhất ở hai mức độ phức tạp vận hành. Cả hai trụ cột vận hành một backend phía công ty nơi IP nhạy cảm cư trú (nguyên tắc bảo vệ IP); bề mặt phía client là một skill giao diện mỏng trong cả hai trường hợp. Backend Trụ cột 1 là đa-tenant chia sẻ; backend Trụ cột 2 là tuỳ chỉnh theo từng dự án. Instrument nâng cấp từ Trụ cột 1 lên Trụ cột 2 khi độ phức tạp backend đòi hỏi. |
 | **Bối cảnh đầu vào** | Đội ngũ khởi điểm 3 người (2 thường trực, 1 theo từng dự án); ba phiên bản tham chiếu cấp production — Mindgap (Trụ cột 1, BigSmall), ATP (Trụ cột 2 backend, BigSmall), Agent Rung (Trụ cột 2 cyber-physical, Panalogy Lab); công ty Cybersecurity và IoT trong Trung tâm; thị trường Việt Nam là mặt bằng triển khai. Giả định có nhu cầu; không tranh luận về nhu cầu trong tài liệu này. |
 | **Định nghĩa Instrument** | 12 thuộc tính cấu trúc — KB đã curate, luồng đa tác tử, calculator xác định, risk gate, rendering contract, cross-cutting references, validator, code hạ tầng hỗ trợ, deployment posture, connector (commodity + tuỳ chỉnh), web search tác tử chất lượng, tích hợp mô hình sinh. |
 | **Mô hình khả năng xây dựng** | Trụ cột 1: catalogue với ba vùng sẵn sàng (sẵn sàng ngay, một-chu-kỳ, hai-chu-kỳ) và nguyên tắc triển khai production nhanh nhất có thể. Trụ cột 2: kiến trúc tham chiếu + sẵn sàng huy động, không phải danh sách sản phẩm. |
 | **Đội ngũ khởi điểm** | AI Lead (Sơn — vai trò cấp Chief AI Officer, 1/3 tải danh nghĩa nhưng output ≈ full-FTE, 120 triệu VND/tháng, mức đối tác BigSmall) + Agentic AI Dev (toàn thời gian, do BigSmall cử, 50 triệu VND/tháng theo mức tối thiểu senior full-stack Việt Nam, kiêm PO) + Bằng (Software Architect BigSmall, tính theo dự án cho công việc Trụ cột 2, 30 triệu VND/tháng, không phải chi phí thường xuyên của công ty). Tất cả các con số truy xuất từ báo giá dự án QS của Bằng. Các trigger tuyển dụng được nêu cho PO, dev thứ hai, KB lead, deployment engineer, backend engineer, security engineer. |
-| **Cơ sở chi phí** | Claude Max (100 USD/tháng) làm tham chiếu. Chi phí tính toán Trụ cột 1 ≈ 0 tại biên (chạy trong gói của khách hàng). Chi phí tính toán Trụ cột 2 ≈ 30 USD/kết quả giao (quan sát từ ATP, hệ số lặp 3× trên ~10 USD/báo cáo). |
+| **Cơ sở chi phí** | Khách hàng gánh Claude Max (100 USD/tháng) cho skill giao diện mỏng; công ty vận hành backend nơi phần thực chất của instrument cư trú. Chi phí tính toán Trụ cột 2 ≈ 30 USD/kết quả giao (quan sát từ ATP, hệ số lặp 3× trên ~10 USD/báo cáo). Chi phí tính toán Trụ cột 1 thấp hơn đáng kể (backend đa-tenant chia sẻ) — sẽ được đo trong pilot. |
 | **Cross-venture** | Công ty Cybersecurity = bề mặt tin cậy phía client + quản lý định danh/audit phía server cho Trụ cột 2. Công ty IoT = tích hợp thế giới vật lý + telemetry/actuation cho Trụ cột 2. |
 | **Đối tác BigSmall** | Mindgap và ATP được trích dẫn như portfolio của BigSmall — bằng chứng cho năng lực đã được chứng minh của đội, không phải tài sản mà công ty sở hữu. BigSmall mang đến cho đối tác: brain power đã được chứng minh, nhân lực (Sơn, Agentic Dev, Bằng), và cơ sở chi phí thấp cho các dự án như báo giá QS. Đổi lại, BigSmall dự kiến nắm cổ phần lớn trong công ty AI. Các điều khoản cổ phần, điều khoản license IP, và quản trị nằm ngoài phạm vi kế hoạch này. |
 | **Ngoài phạm vi** | Định giá, đóng gói gói dịch vụ, mục tiêu doanh thu, ước lượng thị trường, go-to-market, định vị cạnh tranh trên thị trường, và các điều khoản cổ phần/quản trị giữa các công ty thuộc phạm vi kế hoạch kinh doanh. Kế hoạch này chỉ cung cấp đầu vào về tính khả thi AI. |
@@ -49,18 +49,33 @@ Bốn tham chiếu cụ thể neo kế hoạch này. Mindgap, plugin marketing i
 
 ## 1. Khung định hình
 
-Công ty AI sản xuất công việc AI cho doanh nghiệp và cơ quan nhà nước Việt Nam theo hai trụ cột, về mặt cấu trúc, là một dòng sản phẩm duy nhất ở hai mức độ hạ tầng.
+Công ty AI sản xuất công việc AI cho doanh nghiệp và cơ quan nhà nước Việt Nam theo hai trụ cột, về mặt cấu trúc, là một dòng sản phẩm duy nhất ở hai mức độ phức tạp vận hành.
 
-- **Trụ cột 1 — Công cụ AI tác tử (Agentic Instruments).** Các plugin Claude được tuỳ biến và bản địa hoá theo tiêu chuẩn công nghiệp, triển khai vào môi trường Claude của khách hàng, đào tạo vào quy trình của khách hàng, và bảo trì theo chu kỳ phát hành.
-- **Trụ cột 2 — Hệ thống AI tác tử (Agentic Systems).** Các dự án theo yêu cầu vượt quá khả năng của một plugin chạy phía Claude — backend từ xa với pipeline đa tác tử, kho dữ liệu đã curate, định danh theo tenant, kết hợp giữa các công ty với Cybersecurity và IoT — sản xuất dưới dạng hệ thống có triển khai, đào tạo, và bảo trì.
+- **Trụ cột 1 — Công cụ AI tác tử (Agentic Instruments).** Các năng lực tác tử được tuỳ biến và bản địa hoá, triển khai cho khách hàng, đào tạo vào quy trình của khách hàng, và bảo trì theo chu kỳ phát hành. Bề mặt phía client là một skill giao diện mỏng; công ty vận hành một backend nơi IP nhạy cảm của instrument cư trú.
+- **Trụ cột 2 — Hệ thống AI tác tử (Agentic Systems).** Các dự án theo yêu cầu với độ phức tạp vận hành cao hơn một instrument Trụ cột 1 — backend tuỳ chỉnh theo từng dự án, quản lý trạng thái sâu hơn, audit cho ngành được quy định, kết hợp cross-venture với các công ty Cybersecurity và IoT, tích hợp thế giới vật lý. Cùng tư thế kiến trúc với Trụ cột 1; vận hành đòi hỏi nhiều hơn.
 
-Hai trụ cột chia sẻ chung một kỷ luật kỹ thuật, một thư viện connector, và một kiến trúc tham chiếu. Một instrument vượt khỏi khả năng vận hành phía Claude sẽ nâng cấp thành hệ thống Trụ cột 2 thông qua hạ tầng chia sẻ này, không phải bằng cách xây dựng lại từ đầu.
+Hai trụ cột chia sẻ chung một kỷ luật kỹ thuật, một thư viện connector, một kiến trúc tham chiếu, và một nguyên tắc bảo vệ IP không thoả hiệp: tài sản trí tuệ nhạy cảm của công ty — knowledge base đã curate, thiết kế đa tác tử, logic calculator, rubric và prompt, template render, quy tắc validator — cư trú trên backend MCP từ xa của công ty, không phải trong môi trường khách hàng. Bề mặt phía client là một skill giao diện mỏng gọi đến backend qua một protocol đã xác thực. Cách phân chia chính xác giữa client và server, và các chi tiết vận hành của backend, là quyết định triển khai theo từng instrument; điều bất biến là IP của công ty không ship vào trong môi trường khách hàng.
+
+Sự phân biệt giữa hai trụ cột vì vậy là độ phức tạp vận hành của backend, không phải có hay không có backend. Một instrument có độ phức tạp backend vượt khỏi vận hành Trụ cột 1 sẽ nâng cấp thành dự án Trụ cột 2 thông qua hạ tầng chia sẻ này, không phải bằng cách xây dựng lại từ đầu.
 
 ---
 
 ## 2. Bối cảnh kế hoạch giả định
 
 Kế hoạch này lấy những điều sau đây làm đầu vào cho trước. Đây là bối cảnh mà AI Lead được giao xây dựng kế hoạch, và lập luận về tính khả thi trong các mục 3 đến 8 dựa trên chúng.
+
+### 2.0 Vì sao việc ứng dụng AI là tất yếu trong doanh nghiệp và cơ quan nhà nước Việt Nam
+
+Kế hoạch không tranh luận về nhu cầu thị trường — đó là phạm vi của kế hoạch kinh doanh. Nhưng lập luận về tính khả thi dựa trên một sự thật cấu trúc: việc ứng dụng AI trong doanh nghiệp và cơ quan nhà nước Việt Nam đã đang diễn ra, được thúc đẩy bởi sáu lực mà công việc của công ty được định vị bên trong. Các lực này được trình bày ngắn gọn ở đây như bối cảnh chứ không phải lập luận thương mại; kế hoạch kinh doanh sẽ định lượng chúng.
+
+- **Kinh tế.** Gói Claude Max 100 USD/tháng cung cấp truy cập liên tục vào một tác tử đa năng có thể gọi các custom skill, đọc tài liệu, search web, và phối hợp với các hệ thống đã kết nối. So sánh chi phí trong vận hành không còn là "phần mềm vs thủ công" mà là "người vận hành có hỗ trợ tác tử vs người vận hành không có hỗ trợ." Khoảng cách chi phí minh bạch và nhỏ, và đã được tính vào cách doanh nghiệp Việt Nam suy nghĩ về tuyển dụng và công cụ trong năm 2026.
+- **Quản lý.** Doanh nghiệp Việt Nam do chủ điều hành và doanh nghiệp tầm trung thường vận hành với tầng quản lý trung gian mỏng và tài liệu hoá quy trình yếu. Một công cụ AI tác tử được thiết kế tốt buộc tài liệu hoá quy trình phải tồn tại như một sản phẩm phụ của việc xây dựng. Các tầng quản lý vốn từng kháng cự SOP chính thức sẽ chấp nhận khi nó đến dưới dạng một công cụ làm việc thay vì một bài tập tuân thủ.
+- **Công nghệ.** Các hệ thống AI tác tử ngồi trên stack mà doanh nghiệp đã có — Zalo, Excel, một ERP, tài liệu tiếng Việt — và không đòi hỏi migration. Việc ứng dụng không gây gián đoạn ở tầng hạ tầng, nghĩa là cánh cổng là cho-phép-triển-khai, không phải cho-phép-thay-thế-platform. Khả năng tiếng Việt của Claude nâng trần địa phương lên cao hơn.
+- **Văn hoá-ngôn ngữ.** Doanh nghiệp Việt Nam vận hành bằng tiếng Việt — giao tiếp khách hàng, hợp đồng, kê khai thuế, trao đổi nội bộ. Các plugin tiếng-Anh-trước generic không đáp ứng thực tế này. Các instrument được build từ ngữ cảnh sơ cấp Việt Nam — văn bản pháp luật Việt Nam, knowledge base chuẩn-mực-văn-hoá Việt Nam, quy ước vận hành Việt Nam — có lợi thế cấu trúc theo những cách mà việc cải tiến model generic không khép lại được.
+- **Quy định và chính sách.** Nhà nước Việt Nam là một bên tham gia tích cực vào đường cong ứng dụng AI thông qua Chiến lược Quốc gia về AI đến 2030, chương trình chuyển đổi số quốc gia, và các sáng kiến AI trong khu vực công. Ở phía ràng buộc, Luật An ninh mạng và Nghị định Bảo vệ Dữ liệu Cá nhân (Nghị định 13/2023) định hướng việc ứng dụng vào các nhà cung cấp có thể chứng minh kỷ luật kỹ thuật — triển khai cấp instrument với KB đã curate, audit trail, và định danh theo tenant được ưu tiên hơn các skill ứng biến.
+- **Địa-chính-trị và cấu trúc thị trường.** Việt Nam là bên hưởng lợi từ sự tái cấu trúc chuỗi cung ứng và là một bên tham gia vào các cấu trúc thương mại ASEAN/APAC. Các doanh nghiệp Việt Nam cạnh tranh trong khu vực phải đối mặt với áp lực ứng dụng đến từ ngoài đất nước — khách hàng và đối tác trong khu vực ngày càng kỳ vọng vận hành chất lượng, dịch vụ, và tuân thủ có hỗ trợ AI. Các instrument được curate cho thực tế pháp lý, văn hoá, và vận hành của Việt Nam cũng phục vụ vận hành Việt-kiều và vận hành tiếng Việt khắp khu vực, mở rộng mặt bằng triển khai vượt khỏi biên giới quốc gia.
+
+Sáu lực này kết hợp lại thành một thị trường mà ở đó doanh nghiệp và cơ quan nhà nước Việt Nam sẽ ứng dụng năng lực tác tử ở quy mô lớn trong vài năm tới. Nhiệm vụ của công ty không phải là tạo ra nhu cầu này; mà là đến với kỷ luật kỹ thuật mà phần còn lại của kế hoạch quy định.
 
 ### 2.1 Đội ngũ
 
@@ -146,7 +161,7 @@ Bức tranh đội ngũ và chi phí của kế hoạch dựa trên giả địn
 
 ### 3.1 Trụ cột 1 — Công cụ AI tác tử (Agentic Instruments)
 
-Một Công cụ AI tác tử (agentic instrument) là một plugin Claude, ngoài hợp đồng skill cơ bản, còn mang theo 12 thuộc tính cấu trúc sau đây. Mindgap — plugin marketing intelligence của BigSmall — là phiên bản tham chiếu đầu tiên của lớp này trong bối cảnh đối tác; định nghĩa dưới đây là sự khái quát hoá rút ra từ kiến trúc của Mindgap, không phải một quy cách áp lên nó. Mindgap vẫn là công việc của BigSmall; các instrument Trụ cột 1 của chính công ty là công việc mới do đội của công ty build theo cùng kỷ luật.
+Một Công cụ AI tác tử (agentic instrument) là một hệ thống mà bề mặt đối mặt người dùng là một skill Claude giao diện mỏng và phần thực chất — IP nhạy cảm, knowledge đã curate, logic đa tác tử, tính toán xác định, template render — cư trú trên backend MCP từ xa của công ty (theo nguyên tắc bảo vệ IP ở mục 1). Instrument mang theo 12 thuộc tính cấu trúc sau đây; những thuộc tính này mô tả hệ thống nhìn-toàn-thể, không chỉ mô tả file skill phía client. Mindgap — plugin marketing intelligence của BigSmall — là phiên bản tham chiếu đầu tiên của lớp này trong bối cảnh đối tác; định nghĩa 12 thuộc tính là sự khái quát hoá rút ra từ kiến trúc của Mindgap. Mindgap vẫn là công việc của BigSmall, hiện đang được tái cấu trúc để phù hợp với nguyên tắc bảo vệ IP khi chuyển sang triển khai thương mại; các instrument Trụ cột 1 của chính công ty là công việc mới do đội của công ty build theo cùng kỷ luật.
 
 #### Mười hai thuộc tính
 
@@ -158,7 +173,7 @@ Một Công cụ AI tác tử (agentic instrument) là một plugin Claude, ngo�
 6. **Cross-cutting references.** Hợp đồng working-folder, hợp đồng elicitation-form, citation rule, report invariants, brand-loader — chia sẻ giữa tất cả skill trong plugin để kỷ luật nhất quán.
 7. **Validator.** Một script thực thi các hợp đồng tại thời điểm build — tuân thủ schema, độ tươi review, sự khớp của vocabulary trigger, phát hiện phần tử không được phép.
 8. **Code hạ tầng hỗ trợ.** Code trợ giúp ngoài calculator — video extractor, working-folder resolver, template substituter, KB loader, risk-brief assembler.
-9. **Deployment posture theo tenant với đảm bảo về security và privacy.** Ai cài đặt, KB nằm ở đâu, cái gì được log, cái gì rời khỏi ranh giới của khách hàng, cập nhật lan truyền thế nào, xác thực hoạt động ra sao nếu có MCP server từ xa, PII trong artefact working-folder được xử lý thế nào. Thuộc tính này là nơi công ty Cybersecurity trở thành đầu vào cấu trúc chứ không phải cross-sell tuỳ chọn.
+9. **Deployment posture theo tenant với đảm bảo về security, privacy, và bảo vệ IP.** IP nhạy cảm — KB, calculator, prompt, rubric, template render, quy tắc validator — cư trú trên backend MCP từ xa của công ty, không trong môi trường khách hàng (nguyên tắc bảo vệ IP ở mục 1). Skill phía client là một giao diện mỏng gọi đến backend qua protocol đã xác thực. Định danh theo tenant, audit logging, tài liệu hoá luồng dữ liệu, lan truyền cập nhật, và xử lý PII đều là một phần của thuộc tính này. Cách phân chia chính xác giữa client và server, posture hosting và vận hành của backend, và chu kỳ audit là các quyết định triển khai theo từng instrument; điều bất biến là IP của công ty không ship vào trong môi trường khách hàng. Thuộc tính này là nơi công ty Cybersecurity trở thành đầu vào cấu trúc chứ không phải cross-sell tuỳ chọn.
 10. **Hợp đồng connector có type cho dữ liệu ngoài.** Hai sub-property: (a) điều phối qua các connector Anthropic native và hệ sinh thái MCP cho các nguồn SaaS phổ biến — Google Drive, Notion, Figma, Slack, SharePoint, HubSpot, Box, v.v., như Mindgap đã trình diễn; và (b) connector tuỳ chỉnh — MCP server hoặc adapter trực tiếp — cho các hệ thống chuyên biệt của khách hàng bao gồm ERP nội địa (MISA, Bravo, Fast, Effect), cơ sở dữ liệu SQL riêng, API nội bộ, nhà cung cấp e-invoice, archive Zalo OA, và cổng nộp hồ sơ của cơ quan nhà nước. Kỹ thuật connector tuỳ chỉnh là một phần của triển khai instrument; các connector tích luỹ tạo thành một thư viện sở hữu, cộng dồn qua các dự án khách hàng.
 11. **Web search tác tử chất lượng.** Một lớp phân tách knowledge đã curate (KB của plugin, được version) khỏi evidence trực tiếp (open-web search, real-time pull), chỉ kích hoạt search khi pipeline yêu cầu, quality-filter và dedupe evidence trả về, đánh dấu citation evidence trực tiếp khác với citation KB, và degrade gracefully khi search không khả dụng.
 12. **Tích hợp mô hình sinh.** Một lớp routing mô hình (mô hình nào cho yêu cầu nào), một lớp dịch prompt (instrument sở hữu việc chuyển brief sáng tạo sang prompt cho mô hình), một lớp overlay safety và brand (output sinh ra phải qua cùng các kiểm tra rủi ro và brand như content do người viết), và một hợp đồng persist asset. Skill `create-content` của Mindgap đã tích hợp GPT Image, Midjourney, Flux, Sora, Veo 3.1, Runway.
@@ -192,17 +207,17 @@ Với mỗi dự án, công ty sản xuất:
 
 ### 3.2 Trụ cột 2 — Hệ thống AI tác tử (Agentic Systems)
 
-Một hệ thống AI tác tử Trụ cột 2 là một dự án vượt khỏi khả năng của plugin chạy phía Claude. ATP — backend phân tích quản trị của BigSmall cho sàn crypto Việt Nam — là phiên bản tham chiếu đầu tiên của lớp này trong bối cảnh đối tác. Nó không phải là một skill có thêm gia vị; nó là một MCP server từ xa với các tác tử phía server, các kho evidence đã curate, định danh theo tenant bằng OAuth, và một pipeline nhiều giai đoạn (`gather_context` → `gather_evidence` → enrichment bằng web search → `evaluate_legal` → `evaluate_[design/attack/spec]` → `simulate` → render) trả một báo cáo xác định về một skill giao diện mỏng phía Claude. ATP vẫn là công việc của BigSmall; các hệ thống Trụ cột 2 của chính công ty là các build mới được đặc biệt hoá từ cùng kiến trúc tham chiếu.
+Một hệ thống AI tác tử Trụ cột 2 là một dự án mà độ phức tạp backend vượt khỏi khả năng một instrument Trụ cột 1 mang được. Cả hai trụ cột chia sẻ nguyên tắc bảo vệ IP (IP nhạy cảm trên backend của công ty, skill giao diện mỏng phía client — mục 1) và 12 thuộc tính cấu trúc (mục 3.1); sự khác biệt là độ phức tạp vận hành. Backend Trụ cột 2 là tuỳ chỉnh theo từng dự án, với quản lý trạng thái sâu hơn, audit cho ngành được quy định, kết hợp cross-venture với Cybersecurity và IoT, và thường có tích hợp thế giới vật lý. ATP — backend phân tích quản trị của BigSmall cho sàn crypto Việt Nam — là phiên bản tham chiếu đầu tiên của lớp này trong bối cảnh đối tác: một MCP server từ xa với các tác tử phía server, các kho evidence đã curate, định danh theo tenant bằng OAuth, và một pipeline nhiều giai đoạn (`gather_context` → `gather_evidence` → enrichment bằng web search → `evaluate_legal` → `evaluate_[design/attack/spec]` → `simulate` → render) trả một báo cáo xác định về một skill giao diện mỏng phía Claude. ATP vẫn là công việc của BigSmall; các hệ thống Trụ cột 2 của chính công ty là các build mới được đặc biệt hoá từ cùng kiến trúc tham chiếu.
 
 #### Khi nào một vấn đề thuộc Trụ cột 2 thay vì Trụ cột 1
 
-Công ty triage một dự án vào Trụ cột 2 khi bất kỳ điều kiện nào dưới đây thành lập:
+Cả hai trụ cột đều vận hành một backend của công ty. Công ty triage một dự án vào Trụ cột 2 khi độ phức tạp vận hành của backend tăng vượt khỏi mức một backend Trụ cột 1 chuẩn có thể mang. Các điều kiện kích hoạt bao gồm:
 
-- Khối lượng công việc đòi hỏi một kho curate quá lớn hoặc quá nhạy cảm để ship trong một plugin — cơ sở văn bản pháp luật Việt Nam, archive quan điểm cơ quan quản lý, thư viện tiền lệ sự cố, kho tuân thủ theo ngành.
-- Pipeline đòi hỏi điều phối đa tác tử phía server, với các tác tử cần trạng thái bền, đánh giá kéo dài, hoặc truy cập các nguồn dữ liệu bên thứ ba không nên lộ phía client.
-- Dự án đòi hỏi định danh theo tenant bằng OAuth, audit logging, và quản trị mức tenant mà working folder Claude không thể cung cấp.
-- Dự án kết hợp giữa các công ty Cybersecurity và IoT trong Trung tâm, đòi hỏi uỷ quyền, telemetry, và actuation được phối hợp mà chỉ backend chia sẻ mới mang được.
-- Khối lượng công việc liên quan tích hợp thế giới vật lý — cảm biến, actuator, edge gateway — phải đi qua backend IoT.
+- Pipeline đòi hỏi điều phối tác tử sâu hơn so với mức một backend Trụ cột 1 hỗ trợ — các tác tử cần trạng thái bền qua các horizon dài, simulation đa giai đoạn, hoặc các pipeline gather evidence chuyên biệt.
+- Dự án đòi hỏi posture audit cho ngành được quy định (tài chính được quy định, y tế, khu vực công) — logging tuỳ chỉnh, lưu trữ evidence, và tài liệu hoá tuân thủ vượt khỏi profile audit Trụ cột 1 chuẩn.
+- Dự án kết hợp giữa các công ty Cybersecurity và IoT trong Trung tâm, đòi hỏi uỷ quyền, telemetry, và actuation được phối hợp qua một backend chia sẻ được thiết kế cho kết hợp cross-venture.
+- Khối lượng công việc liên quan tích hợp thế giới vật lý — cảm biến, actuator, edge gateway — đi qua backend IoT.
+- Dự án đòi hỏi hạ tầng tuỳ chỉnh theo tenant (hosting riêng, đảm bảo cô lập, sắp xếp định danh tuỳ chỉnh) vượt khỏi mức backend đa-tenant Trụ cột 1 chuẩn.
 
 #### Kiến trúc tham chiếu
 
@@ -277,6 +292,8 @@ Một instrument không phải là skill khó hơn; nó là một lớp artefact
 | **Độ bền kỹ thuật trong 24 tháng** | Drift — KB lỗi thời, điểm không lặp lại, người build nghỉ việc | Đóng băng sau khi bàn giao — không có chu kỳ review | Được bảo trì — KB refresh, validator bắt drift, connector cộng dồn |
 
 Hàng cuối là tuyên bố về tính khả thi kỹ thuật. Skill tự-build và skill do integrator build tạo ra một artefact tại một thời điểm mà chất lượng sẽ suy giảm khi KB lỗi thời, điểm không còn lặp lại được, và người build gốc rời đi. Một instrument của công ty được bảo trì theo kỷ luật 12 thuộc tính — KB được refresh theo chu kỳ, validator bắt drift ngay tại thời điểm build, các connector cộng dồn qua các khách hàng, và posture cybersec/riêng tư là cấu trúc. Khác biệt đó là kỹ thuật, không phải thương mại.
+
+Còn có một khác biệt cấu trúc về bảo vệ IP, theo nguyên tắc ở mục 1: IP nhạy cảm của công ty — KB đã curate, logic calculator, thiết kế đa tác tử, rubric, prompt, template render — cư trú trên backend MCP từ xa của công ty, không trong môi trường khách hàng. Một khách hàng tự build chỉ có quyền truy cập vào skill giao diện mỏng và những gì khách hàng tự build; không thể tái tạo phần thực chất của instrument vì phần thực chất không có trong môi trường khách hàng để copy. Một freelancer build một skill một-lần cho khách hàng cũng có cùng ràng buộc. Lợi thế kỹ thuật của công ty vì vậy không chỉ là "kỷ luật tốt hơn" mà còn là "IP định nghĩa instrument về cấu trúc không thể tiếp cận được bởi bất kỳ ai ngoài backend của công ty."
 
 ### 4.3 Tầng Trụ cột 2 — tập khả thi là các shop chuyên sâu
 
@@ -414,13 +431,13 @@ AI Lead mang một trách nhiệm đào tạo cấu trúc: mỗi lần tuyển m
 
 Mục này trình bày vật lý chi phí và sử dụng của vận hành AI của công ty — công việc tốn bao nhiêu để sản xuất. Nó không trình bày định giá. Định giá, đóng gói, biên, chiết khấu, thương mại theo-seat hay theo-báo-cáo thuộc phạm vi kế hoạch kinh doanh.
 
-### 7.1 Cơ sở — Claude Max làm tham chiếu chi phí
+### 7.1 Cơ sở — Claude Max của khách hàng cộng backend do công ty vận hành
 
-Lập luận về chi phí đơn vị của công ty lấy Claude Max (hiện tại 100 USD/tháng mỗi người dùng) làm cơ sở chi phí cho tính toán phía Claude. Khách hàng doanh nghiệp và nhà nước Việt Nam được giả định tự gánh gói Claude Max hoặc tier cao hơn cho nhân viên vận hành của họ; công ty không trả gói của khách hàng. Bất kỳ sai lệch nào với giả định này đều được cảnh báo rõ trong scope dự án.
+Cả hai trụ cột chạy trên cùng hình dạng vật lý chi phí: khách hàng gánh gói Claude Max (hiện tại 100 USD/tháng mỗi người dùng) cho skill giao diện mỏng phía họ, và công ty vận hành một backend MCP từ xa nơi IP nhạy cảm và phần việc nặng của instrument cư trú (nguyên tắc bảo vệ IP ở mục 1). Gói Claude Max là của khách hàng; chi phí backend — token Anthropic API cho call tác tử phía server, hosting, lưu trữ, logging, định danh, và audit — là của công ty. Bất kỳ sai lệch nào với giả định khách hàng tự gánh Claude Max đều được cảnh báo rõ trong scope dự án.
 
-Theo cơ sở này, một instrument Trụ cột 1 chạy hoàn toàn phía Claude của khách hàng có chi phí tính toán biên cho khách hàng gần như bằng không (họ đã trả Max) và chi phí tính toán biên cho công ty gần như bằng không (instrument thực thi trong gói của khách hàng). Cơ sở chi phí của công ty ở Trụ cột 1 là đội ngũ, curate KB, hỗ trợ triển khai, bảo trì, và bất kỳ kỹ thuật connector tuỳ chỉnh nào — không phải token.
+Hai trụ cột khác nhau ở profile vận hành của backend, không khác nhau ở chỗ có hay không có backend. Backend Trụ cột 1 là hạ tầng đa-tenant chia sẻ mang nhiều instrument; chi phí tính toán mỗi dự án thấp hơn đáng kể so với Trụ cột 2 vì backend được chia sẻ, các pipeline nhẹ hơn, và token spend mỗi lần chạy được giới hạn. Backend Trụ cột 2 là tuỳ chỉnh theo từng dự án, với các pipeline sâu hơn, overhead audit cho ngành được quy định, và kết hợp cross-venture — chi phí tính toán mỗi dự án cao hơn đáng kể.
 
-Một hệ thống AI tác tử Trụ cột 2 thì khác. Khách hàng dùng Claude Max cho giao diện skill, nhưng backend là hạ tầng công ty vận hành, và backend tiêu thụ token Anthropic API mỗi call tác tử phía server, cộng chi phí hạ tầng. Con số thực nghiệm của ATP là khoảng 10 USD mỗi báo cáo được sản xuất, với số lần lặp thông thường ba đến bốn lần mỗi output sử dụng được, cho chi phí tính toán khoảng 30 USD mỗi deliverable giao đến người dùng. Đây là tham chiếu cho profile mỗi lần chạy của Trụ cột 2.
+Profile tham chiếu Trụ cột 2 được neo vào ATP: khoảng 10 USD mỗi báo cáo được sản xuất, với số lần lặp thông thường ba đến bốn lần mỗi output sử dụng được, cho chi phí tính toán khoảng 30 USD mỗi deliverable giao đến người dùng. Profile tham chiếu Trụ cột 1 sẽ được đo trong các triển khai pilot; dự kiến là một phần nhỏ của profile Trụ cột 2 cho cùng một output, do các pipeline backend nhẹ hơn và cơ sở hạ tầng chia sẻ, nhưng không phải bằng không.
 
 ### 7.2 Lương đội ngũ
 
@@ -464,13 +481,14 @@ Các dòng chi phí theo từng dự án cho một triển khai Trụ cột 1 đ
 - **Scoping và discovery** — thời gian đội, thường 5-10 ngày làm việc tuỳ độ phức tạp và mức độ sẵn sàng của khách hàng.
 - **Bản địa hoá và tuỳ biến instrument** — thời gian đội, thay đổi theo độ phức tạp instrument và điều chỉnh theo khách hàng.
 - **Kỹ thuật connector tuỳ chỉnh** — một lần nếu connector mới với thư viện; gần bằng không nếu connector đã có. Ngân sách theo mức thời gian senior dev cho connector mới.
+- **Cấp phát tenant trên backend** — cấp phát theo từng khách hàng trên backend Trụ cột 1 chia sẻ của công ty (định danh tenant, policy truy cập, scope audit-log, pin phiên bản KB). Chi phí chuẩn theo tenant cộng vào run-rate của backend chia sẻ.
 - **Tích hợp phía client** — VPN, sandbox ERP, nguồn dữ liệu test, ngày on-site. Thay đổi theo khách hàng; thường được gộp vào phí triển khai ở các dự án đầu.
 - **Đào tạo** — bàn giao cho nhân viên vận hành của khách hàng; thời gian đội cộng phát triển tài liệu đào tạo chia sẻ qua các dự án.
-- **Bảo trì và hỗ trợ** — thời gian đội liên tục tỉ lệ với số instrument dưới hợp đồng bảo trì và chu kỳ phát hành của chúng.
+- **Bảo trì và hỗ trợ** — thời gian đội liên tục cộng phần chia của khách hàng vào run-rate backend chia sẻ; tỉ lệ với số instrument dưới hợp đồng bảo trì và chu kỳ phát hành của chúng.
 
 #### Chi phí tính toán mỗi lần chạy Trụ cột 1
 
-Trên cơ sở Claude Max, chi phí tính toán mỗi lần chạy Trụ cột 1 hiệu quả bằng không tại biên cho khách hàng và bằng không cho công ty. Các lần chạy instrument tiêu thụ ngân sách sử dụng Claude Max của khách hàng; công ty không tính phí tính toán cho Trụ cột 1 trừ khi instrument dùng các component backend do công ty vận hành (trong trường hợp đó xem chi phí tính toán Trụ cột 2).
+Các lần chạy instrument Trụ cột 1 tiêu thụ hai luồng tính toán: gói Claude Max của khách hàng cho skill giao diện mỏng (khách hàng trả như một phần của gói đăng ký hiện có), và backend của công ty cho phần thực chất của instrument (công ty trả như một phần của chi phí vận hành). Backend Trụ cột 1 là hạ tầng đa-tenant chia sẻ mang nhiều instrument; chi phí tính toán mỗi lần chạy thấp hơn đáng kể so với Trụ cột 2 — sẽ được đo trong các triển khai pilot, nhưng dự kiến là một phần nhỏ của tham chiếu 10 USD/báo cáo Trụ cột 2. Con số chính xác phụ thuộc độ sâu pipeline backend của instrument, fanout sub-agent, và tải render.
 
 #### Dự án build backend Trụ cột 2
 

@@ -5,24 +5,26 @@
 		en: {
 			pillar1: 'Pillar 1',
 			pillar1Name: 'Agentic Instruments',
-			pillar1Note: 'Client-side · runs in Claude Max',
+			pillar1Note: 'Shared venture backend · thin skill interface',
 			pillar2: 'Pillar 2',
 			pillar2Name: 'Agentic Systems',
-			pillar2Note: 'Remote MCP · cyber-physical',
+			pillar2Note: 'Bespoke backend · regulated · cyber-physical',
 			graduates: 'graduates',
 			sharedLabel: 'Shared discipline',
-			sharedItems: '12 properties · connector library · reference architecture · validator'
+			sharedItems:
+				'12 properties · IP on venture backend · connector library · reference architecture · validator'
 		},
 		vi: {
 			pillar1: 'Trụ cột 1',
 			pillar1Name: 'Công cụ AI tác tử',
-			pillar1Note: 'Phía client · chạy trong Claude Max',
+			pillar1Note: 'Backend dùng chung · skill interface mỏng',
 			pillar2: 'Trụ cột 2',
 			pillar2Name: 'Hệ thống AI tác tử',
-			pillar2Note: 'Backend MCP · cyber-physical',
+			pillar2Note: 'Backend theo dự án · ngành quy định · cyber-physical',
 			graduates: 'nâng cấp',
 			sharedLabel: 'Kỷ luật chung',
-			sharedItems: '12 thuộc tính · thư viện connector · kiến trúc tham chiếu · validator'
+			sharedItems:
+				'12 thuộc tính · IP trên backend công ty · thư viện connector · kiến trúc tham chiếu · validator'
 		}
 	} as const;
 

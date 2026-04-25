@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { Section } from '$lib/markdown';
+	import HeroVisual from './visuals/HeroVisual.svelte';
 	import PillarsVisual from './visuals/PillarsVisual.svelte';
 	import CostsVisual from './visuals/CostsVisual.svelte';
 	import ReadinessVisual from './visuals/ReadinessVisual.svelte';
@@ -12,11 +13,14 @@
 	type Props = { section: Section };
 	let { section }: Props = $props();
 
-	// § 1 (Scope) has no number in the source, but appears at origIndex 1.
+	// § 0 At-a-glance is the hero; § 1 (Scope) has no number in the source.
+	const isHero = $derived(section.number === '0' || section.origIndex === 0);
 	const isScope = $derived(section.number === null && section.origIndex === 1);
 </script>
 
-{#if isScope}
+{#if isHero}
+	<div class="section-visual"><HeroVisual /></div>
+{:else if isScope}
 	<div class="section-visual"><ScopeVisual /></div>
 {:else if section.number === '2'}
 	<div class="section-visual"><ContextVisual /></div>

@@ -61,7 +61,7 @@ export const summaries: Record<Lang, Record<number, string>> = {
 		5: 'What the venture can build that client self-build and freelancers cannot — a property-by-property comparison.',
 		6: 'Pillar 1 catalogue with three readiness zones. Pillar 2 reference-architecture mobilisation — one-to-two-week scoping.',
 		7: 'Two standing, one per-engagement. Six expansion roles — hired by workload triggers, not calendar.',
-		8: 'Claude Max baseline. ~$0 at Pillar 1 margin. ~$30 per Pillar 2 deliverable. QS quote anchors the salaries.',
+		8: 'Both pillars run a venture backend. Pillar-1 shared multi-tenant, pilot-measured. Pillar-2 ~$30/deliverable. QS quote anchors the salaries.',
 		9: 'Seven AI-operating risks. Mitigations are engineering-operational — KB cadence, validator, deployment posture.',
 		10: 'The entire plan in one page — feasibility claim in its shortest form.',
 		11: 'Reference instances, Vietnamese regulatory context, Anthropic platform, and the claims original to this drafting.'
@@ -74,7 +74,7 @@ export const summaries: Record<Lang, Record<number, string>> = {
 		5: 'Những gì công ty có thể xây mà khách hàng tự build và freelancer không thể — so sánh từng thuộc tính.',
 		6: 'Catalogue Trụ cột 1 với ba vùng sẵn sàng. Sẵn sàng huy động Trụ cột 2 — scoping 1–2 tuần.',
 		7: 'Hai thường trực, một theo dự án. Sáu vai trò mở rộng — tuyển theo trigger khối lượng công việc, không theo lịch.',
-		8: 'Cơ sở Claude Max. ~0 USD tại biên Trụ cột 1. ~30 USD/kết quả Trụ cột 2. Báo giá QS neo mức lương.',
+		8: 'Cả hai trụ cột đều chạy backend của công ty. Trụ cột 1 dùng chung đa tenant, đo trong pilot. Trụ cột 2 ~30 USD/kết quả. Báo giá QS neo mức lương.',
 		9: 'Bảy rủi ro vận hành AI. Giảm thiểu là engineering-operational — chu kỳ KB, validator, deployment posture.',
 		10: 'Toàn bộ kế hoạch trong một trang — tuyên bố khả thi ở dạng ngắn nhất.',
 		11: 'Các phiên bản tham chiếu, bối cảnh pháp lý Việt Nam, nền tảng Anthropic, và các đóng góp gốc của kế hoạch này.'
@@ -102,11 +102,11 @@ export const uiStrings = {
 		pillarOne: 'Pillar 1',
 		pillarOneName: 'Agentic Instruments',
 		pillarOneBlurb:
-			"Client-side Claude plugins built to 12 structural properties. Runs on client's Claude Max. Reference: Mindgap.",
+			'Thin skill interface on the client, 12-property instrument on a shared venture backend. IP stays server-side. Reference: Mindgap.',
 		pillarTwo: 'Pillar 2',
 		pillarTwoName: 'Agentic Systems',
 		pillarTwoBlurb:
-			'Remote MCP backends and cyber-physical agents. Multi-agent pipelines, tenanted identity. References: ATP, Agent Rung.',
+			'Bespoke venture backend per engagement. Regulated-industry audit, cyber-physical integration, cross-venture composition. References: ATP, Agent Rung.',
 		planTitle: 'AI Plan'
 	},
 	vi: {
@@ -129,11 +129,11 @@ export const uiStrings = {
 		pillarOne: 'Trụ cột 1',
 		pillarOneName: 'Công cụ AI tác tử',
 		pillarOneBlurb:
-			'Plugin Claude phía client theo 12 thuộc tính cấu trúc. Chạy trên Claude Max của khách. Tham chiếu: Mindgap.',
+			'Skill interface mỏng phía client, instrument 12 thuộc tính trên backend dùng chung của công ty. IP ở server. Tham chiếu: Mindgap.',
 		pillarTwo: 'Trụ cột 2',
 		pillarTwoName: 'Hệ thống AI tác tử',
 		pillarTwoBlurb:
-			'Backend MCP từ xa và tác tử cyber-physical. Pipeline đa tác tử, định danh theo tenant. Tham chiếu: ATP, Agent Rung.',
+			'Backend riêng theo dự án. Audit ngành quy định, tích hợp cyber-physical, cross-venture. Tham chiếu: ATP, Agent Rung.',
 		planTitle: 'Kế hoạch AI'
 	}
 } as const;

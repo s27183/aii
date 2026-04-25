@@ -25,12 +25,12 @@ The diagram and table below summarise the plan's structure. Everything that foll
 | Field | Value |
 | --- | --- |
 | **What this plan covers** | The AI feasibility of building agentic instruments (Pillar 1) and agentic systems (Pillar 2) for Vietnamese businesses and government, given the team, the reference instances (Mindgap, ATP), and the Innovation Centre's cybersec + IoT capability. Market demand and commercial pricing are the business plan's scope, not this plan's. |
-| **Framing** | One product line at two infrastructure intensities. Pillar-1 instruments graduate to Pillar-2 systems when scale or governance demands push past client-side operation. |
+| **Framing** | One product line at two operational complexities. Both pillars run a venture-side backend on which sensitive IP lives (the IP-protection principle); the client-side surface is a thin skill interface in both cases. Pillar-1 backends are shared multi-tenant; Pillar-2 backends are bespoke per engagement. Instruments graduate from Pillar 1 to Pillar 2 when backend complexity demands it. |
 | **Context assumed** | Three-person starting team (two standing, one per-engagement); three production-grade reference instances — Mindgap (Pillar-1, BigSmall), ATP (Pillar-2 backend, BigSmall), Agent Rung (Pillar-2 cyber-physical, Panalogy Lab); cybersec and IoT companies in the Innovation Centre; Vietnamese market as deployment surface. Demand for AI adoption is assumed; it is not argued here. |
 | **Instrument definition** | 12 structural properties — curated KB, multi-agent workflow, deterministic calculators, risk gate, rendering contract, cross-cutting references, validator, supporting code, deployment posture, typed connectors (commodity + custom), quality web search, generative modalities. |
 | **Buildability model** | Pillar 1: catalogue with three readiness zones (ready now, one-window, two-window) and fastest-production-deployment principle. Pillar 2: reference architecture + mobilisation readiness, not a product list. |
 | **Team start** | AI Lead (Sơn — Chief-AI-Officer-class role, 1/3 stated load delivering ≈ full-FTE output, 120M VND/mo, BigSmall-partnership rate) + Agentic AI Dev (full-time, BigSmall-seconded at 50M VND/mo VN senior full-stack minimum, acting PO) + Bằng (BigSmall Software Architect, per-engagement basis for Pillar-2 work, 30M VND/mo, not a standing venture cost). All figures trace to Bằng's QS project quote. Named hiring triggers for PO, second dev, KB lead, deployment engineer, backend engineer, security engineer. |
-| **Cost baseline** | Claude Max ($100/mo) as reference. Pillar-1 compute ≈ 0 at margin (runs in client's subscription). Pillar-2 compute ≈ $30/deliverable (ATP-observed, 3× iteration multiplier on ~$10/report). |
+| **Cost baseline** | Client carries Claude Max ($100/mo) for the thin skill interface; venture runs the backend on which the instrument's substance lives. Pillar-2 compute ≈ $30/deliverable (ATP-observed, 3× iteration multiplier on ~$10/report). Pillar-1 compute is materially lower (shared multi-tenant backend) — to be measured during pilot. |
 | **Cross-venture** | Cybersecurity company = client-side trust surface + Pillar-2 server-side identity/audit. IoT company = physical-world integration + Pillar-2 telemetry/actuation. |
 | **BigSmall partnership** | Mindgap and ATP are cited as BigSmall's portfolio — evidence of the team's demonstrated capability, not assets the venture owns. BigSmall brings to the partnership: demonstrated brain power, talent (Sơn, Agentic Dev, Bằng), and a low-cost basis for engagements like the QS quote. In exchange, BigSmall is expected to hold a large equity share in the AI venture. Equity terms, IP-licensing terms, and governance are out of this plan's scope. |
 | **Out of scope** | Pricing, packaging, revenue targets, market sizing, go-to-market, competitive market positioning, and inter-company equity/governance terms are the business plan's scope. This plan supplies the AI feasibility inputs only. |
@@ -49,18 +49,33 @@ Four concrete references anchor this plan. Mindgap, a marketing-intelligence plu
 
 ## 1. Executive framing
 
-The AI venture produces AI work for Vietnamese businesses and government along two pillars that are, structurally, one product line at two levels of infrastructure intensity.
+The AI venture produces AI work for Vietnamese businesses and government along two pillars that are, structurally, one product line at two levels of operational complexity.
 
-- **Pillar 1 — Agentic Instruments.** Customised and localised Claude plugins built to industrial standards, deployed into the client's Claude environment, trained into the client's operations, and maintained on a release cadence.
-- **Pillar 2 — Agentic Systems.** On-demand engagements that exceed what a Claude-side plugin can cleanly carry — remote backends with multi-agent pipelines, curated corpora, tenanted identity, cross-venture composition with the cybersecurity and IoT companies — produced as a system with deployment, training, and maintenance.
+- **Pillar 1 — Agentic Instruments.** Customised and localised agentic capabilities, deployed for the client, trained into the client's operations, and maintained on a release cadence. The client-side surface is a thin skill interface; the venture runs a backend on which the instrument's sensitive IP lives.
+- **Pillar 2 — Agentic Systems.** On-demand engagements with higher operational complexity than a Pillar-1 instrument — bespoke backends per engagement, deeper state management, regulated-industry audit, cross-venture composition with the cybersecurity and IoT companies, physical-world integration. Same architectural posture as Pillar 1; more demanding to operate.
 
-The two pillars share a single engineering discipline, a single connector library, and a single reference architecture. An instrument that outgrows Claude-side operation graduates to a Pillar-2 system through this shared infrastructure rather than through a rebuild.
+Both pillars share a single engineering discipline, a single connector library, a single reference architecture, and one non-negotiable IP-protection principle: the venture's sensitive intellectual property — curated knowledge bases, multi-agent design, calculator logic, rubrics and prompts, rendering templates, validator rules — lives on the venture's remote MCP backend, not in the client's environment. The client-side surface is a thin skill interface that calls the backend over an authenticated protocol. The exact split between client and server, and the operational details of the backend, are implementation decisions made per instrument; what is invariant is that the venture's IP does not ship inside the client environment.
+
+The distinction between the two pillars is therefore the operational complexity of the backend, not whether there is a backend. An instrument whose backend complexity outgrows Pillar-1 operation graduates to a Pillar-2 engagement through the shared infrastructure rather than through a rebuild.
 
 ---
 
 ## 2. Context assumed by this plan
 
 This plan takes the following as given inputs. They are the context the AI lead was asked to build against, and the feasibility reasoning in sections 3 through 8 rests on them.
+
+### 2.0 Why AI adoption is inevitable in Vietnamese businesses and government
+
+The plan does not argue market demand — that is the business plan's scope. But the feasibility reasoning rests on a structural fact: AI adoption in Vietnamese businesses and government is already in motion, pushed by six forces that the venture's work is positioned inside. The legs below are stated tightly, as context not as commercial argument; the business plan will quantify them.
+
+- **Economic.** A $100/month Claude Max subscription delivers continuous access to a general-purpose agent that can call custom skills, read documents, search the web, and coordinate with connected systems. The cost comparison in operations is no longer "software vs manual" but "agent-assisted operator vs unassisted operator." The cost gap is transparent and small, and it is already priced into how Vietnamese businesses think about hiring and tooling in 2026.
+- **Management.** Vietnamese owner-operated businesses and mid-sized firms tend to run on shallow middle management and weak written process. A well-designed agentic instrument forces process documentation into existence as a byproduct of being built. Management layers that historically resisted formal SOPs accept it when it arrives as a working tool rather than a compliance exercise.
+- **Technology.** Agentic systems sit on top of the stack the business already runs — Zalo, Excel, one ERP, Vietnamese-language documents — and do not demand migration. Adoption is non-disruptive at the infrastructure layer, which means the gate is permission-to-deploy, not permission-to-replatform. Claude's Vietnamese-language capability raises the local ceiling further.
+- **Cultural-linguistic.** Vietnamese businesses operate in Vietnamese — customer communications, contracts, tax submissions, internal conversation. Generic English-first plugins do not meet this reality. Instruments built from Vietnamese primary context — Vietnamese legal corpora, Vietnamese cultural-norm knowledge bases, Vietnamese operational conventions — are structurally advantaged in ways generic model improvement does not close.
+- **Regulatory and policy.** The Vietnamese state is an active participant in the AI-adoption curve through the National Strategy on AI to 2030, the digital-transformation programme, and public-sector AI initiatives. On the constraint side, the Law on Cybersecurity and the Personal Data Protection Decree (Decree 13/2023) channel adoption toward providers who can demonstrate engineering discipline — instrument-grade deployment with curated KBs, audit trails, and tenanted identity is favoured over improvised skills.
+- **Geopolitical and market-structure.** Vietnam is a beneficiary of supply-chain realignment and a participant in ASEAN/APAC trade structures. Vietnamese firms competing regionally face adoption pressure arriving from outside the country — regional customers and counterparts increasingly expect AI-assisted quality, service, and compliance operations. Instruments curated for Vietnam's legal, cultural, and operational reality also serve Vietnamese-diaspora and Vietnamese-language operations across the region, which expands the deployment surface beyond the country's borders.
+
+These six forces combine into a market in which Vietnamese businesses and government will adopt agentic capability at scale over the next several years. The venture's job is not to create this demand; it is to arrive with the engineering discipline that the rest of this plan specifies.
 
 ### 2.1 Team
 
@@ -146,7 +161,7 @@ In exchange for this demonstrated capability, talent, and favourable cost basis 
 
 ### 3.1 Pillar 1 — Agentic Instruments
 
-An agentic instrument is a Claude plugin that, in addition to the base skill contract, carries the following twelve structural properties. Mindgap — BigSmall's marketing-intelligence plugin — is the class's first reference instance in the partnership context; the definition below is a generalisation extracted from Mindgap's architecture rather than a specification imposed on it. Mindgap remains BigSmall's work; the venture's own Pillar-1 instruments are new work built by the venture's team to the same discipline.
+An agentic instrument is a system whose user-facing surface is a thin Claude skill interface and whose substance — sensitive IP, curated knowledge, multi-agent logic, deterministic computation, rendering templates — lives on the venture's remote MCP backend (per the IP-protection principle in section 1). The instrument carries the following twelve structural properties; these properties describe the system as a whole, not just the client-side skill file. Mindgap — BigSmall's marketing-intelligence plugin — is the class's first reference instance in the partnership context; the twelve-property definition is a generalisation extracted from Mindgap's architecture. Mindgap remains BigSmall's work, currently being restructured to align with the IP-protection principle as it moves toward commercial deployment; the venture's own Pillar-1 instruments are new work built by the venture's team to the same discipline.
 
 #### The twelve properties
 
@@ -158,7 +173,7 @@ An agentic instrument is a Claude plugin that, in addition to the base skill con
 6. **Cross-cutting references.** Working-folder contract, elicitation-form contract, citation rule, report invariants, brand-loader — shared across every skill in the plugin so the discipline is coherent.
 7. **Validator.** A script that enforces the contracts at build time — schema compliance, review freshness, trigger-vocabulary alignment, disallowed-element detection.
 8. **Supporting code infrastructure.** Helper code beyond the calculators — video extractors, working-folder resolvers, template substituters, KB loaders, risk-brief assemblers.
-9. **Tenanted deployment posture with security and privacy guarantees.** Who installs, where the KB lives, what gets logged, what leaves the client's boundary, how updates propagate, how authentication works if a remote MCP server is involved, how PII in working-folder artefacts is handled. This property is where the cybersecurity company becomes a structural input rather than an optional cross-sell.
+9. **Tenanted deployment posture with security, privacy, and IP-protection guarantees.** Sensitive IP — KB, calculators, prompts, rubrics, rendering templates, validator rules — lives on the venture's remote MCP backend, not in the client's environment (the IP-protection principle in section 1). The client-side skill is a thin interface that calls the backend over an authenticated protocol. Tenanted identity, audit logging, data-flow documentation, update propagation, and PII handling are all part of this property. The exact split between client and server, the backend's hosting and operational posture, and the audit cadence are implementation decisions made per instrument; what is invariant is that the venture's IP does not ship inside the client environment. This property is where the cybersecurity company becomes a structural input rather than an optional cross-sell.
 10. **Typed external-data connector contract.** Two sub-properties: (a) orchestration across Anthropic-native and MCP-ecosystem connectors for commodity SaaS sources — Google Drive, Notion, Figma, Slack, SharePoint, HubSpot, Box, etc., as Mindgap already demonstrates; and (b) custom connectors — MCP servers or direct adapters — for client-specific systems including local ERPs (MISA, Bravo, Fast, Effect), proprietary SQL databases, internal APIs, e-invoice providers, Zalo OA archives, and government submission portals. Custom-connector engineering is part of instrument deployment; accumulated connectors form a proprietary library that compounds across clients.
 11. **Quality agentic web search.** A layer that separates curated knowledge (the plugin's KB, versioned) from live evidence (open-web search, real-time pulls), triggers search only when the pipeline calls for it, quality-filters and deduplicates returned evidence, marks live-evidence citations distinctly from KB citations, and degrades gracefully when search is unavailable.
 12. **Generative-modality integration.** A model-routing layer (which model for which request), a prompt-translation layer (the instrument owns creative-brief-to-prompt translation), a safety and brand overlay (generated outputs pass the same risk and alignment checks as human-authored content), and an asset-persistence contract. Mindgap's `create-content` skill already integrates GPT Image, Midjourney, Flux, Sora, Veo 3.1, Runway.
@@ -192,17 +207,17 @@ For each engagement, the venture produces:
 
 ### 3.2 Pillar 2 — Agentic Systems
 
-A Pillar-2 agentic system is an engagement that exceeds what a Claude-side plugin can cleanly carry. ATP — BigSmall's governance-analysis backend for Vietnam crypto exchanges — is the class's first reference instance in the partnership context. It is not a skill with extras; it is a remote MCP server with server-side agents, curated evidence stores, OAuth-tenanted identity, and a multi-stage pipeline (`gather_context` → `gather_evidence` → web search enrichment → `evaluate_legal` → `evaluate_[design/attack/spec]` → `simulate` → render) that returns a deterministic report to a thin Claude-side skill interface. ATP remains BigSmall's work; the venture's own Pillar-2 systems are new builds specialised from the same reference architecture.
+A Pillar-2 agentic system is an engagement whose backend complexity exceeds what a Pillar-1 instrument can cleanly carry. Both pillars share the IP-protection principle (sensitive IP on the venture backend, thin client-side skill interface — section 1) and the twelve structural properties (section 3.1); the difference is operational complexity. Pillar-2 backends are bespoke per engagement, with deeper state management, regulated-industry audit, cross-venture composition with cybersecurity and IoT, and frequently physical-world integration. ATP — BigSmall's governance-analysis backend for Vietnam crypto exchanges — is the class's first reference instance in the partnership context: a remote MCP server with server-side agents, curated evidence stores, OAuth-tenanted identity, and a multi-stage pipeline (`gather_context` → `gather_evidence` → web search enrichment → `evaluate_legal` → `evaluate_[design/attack/spec]` → `simulate` → render) that returns a deterministic report to a thin Claude-side skill interface. ATP remains BigSmall's work; the venture's own Pillar-2 systems are new builds specialised from the same reference architecture.
 
 #### When a problem is Pillar 2 rather than Pillar 1
 
-The venture triages an incoming engagement to Pillar 2 when any of the following conditions hold:
+Both pillars run a venture backend. The venture triages an incoming engagement to Pillar 2 when the backend's operational complexity rises past what a standard Pillar-1 backend cleanly carries. Triggering conditions include:
 
-- The workload requires a curated corpus too large or too sensitive to ship inside a plugin — Vietnamese legal-text databases, regulator-position archives, precedent-incident libraries, sector-specific compliance corpora.
-- The pipeline requires multi-agent orchestration on the server side, with agents that need persistent state, long-running evaluation, or access to third-party data sources that should not be exposed client-side.
-- The engagement requires OAuth-tenanted identity, audit logging, and tenant-level governance that a Claude working folder cannot provide.
-- The engagement composes across the Innovation Centre's cybersecurity and IoT companies, requiring coordinated authorisation, telemetry, and actuation that only a shared backend can carry.
-- The workload involves physical-world integration — sensors, actuators, edge gateways — that must route through an IoT backend.
+- The pipeline requires deeper agent orchestration than a Pillar-1 backend supports — agents needing persistent state across long horizons, multi-stage simulation, or specialised evidence-gathering pipelines.
+- The engagement requires regulated-industry audit posture (regulated finance, healthcare, public sector) — bespoke logging, evidence retention, and compliance documentation beyond the standard Pillar-1 audit profile.
+- The engagement composes across the Innovation Centre's cybersecurity and IoT companies, requiring coordinated authorisation, telemetry, and actuation through a shared backend designed for cross-venture composition.
+- The workload involves physical-world integration — sensors, actuators, edge gateways — routed through an IoT backend.
+- The engagement requires bespoke per-tenant infrastructure (dedicated hosting, isolation guarantees, custom identity arrangements) beyond the standard multi-tenant Pillar-1 backend.
 
 #### Reference architecture
 
@@ -277,6 +292,8 @@ An instrument is not a harder skill; it is a different class of artefact. The co
 | **Technical durability over 24 months** | Drifts — KB stale, scores non-reproducible, builder attrition | Frozen at handover — no review cadence after contract | Maintained — KB refreshed, validator catches drift, connectors compound |
 
 The bottom row is the technical-feasibility claim. Self-built and integrator-built skills produce a point-in-time artefact whose quality decays as the KB stales, scores become non-reproducible, and the original builder moves on. A venture instrument is maintained against its twelve-property discipline — the KB is refreshed on cadence, the validator catches drift at build time, the connectors compound across clients, and the cybersec/privacy posture is structural. That difference is technical, not commercial.
+
+There is also a structural IP-protection difference that follows from the principle in section 1: the venture's sensitive IP — curated KB, calculator logic, multi-agent design, rubrics, prompts, rendering templates — lives on the venture's remote MCP backend, not in the client environment. A client self-build has access only to the thin skill interface and to whatever the client builds themselves; it cannot reproduce the instrument's substance because the substance is not in the client environment to copy. A freelancer building a one-off skill for the client has the same constraint. The venture's technical advantage is therefore not just "better discipline" but "the IP that defines the instrument is structurally inaccessible to anyone outside the venture's backend."
 
 ### 4.3 Pillar-2 tier — feasibility set is specialist shops
 
@@ -414,13 +431,13 @@ The AI Lead carries a structural training responsibility: every new hire and eve
 
 This section presents the cost-and-usage physics of the venture's AI operation — what the work costs to produce. It does not present pricing. Pricing, packaging, margins, discounts, per-seat or per-report commercials are the business plan's scope.
 
-### 7.1 Baseline — Claude Max as the cost reference
+### 7.1 Baseline — client Claude Max plus venture-run backend
 
-The venture's unit-economics reasoning takes Claude Max (currently $100 per month per user) as the cost baseline for Claude-side compute. Vietnamese business and government clients are assumed to carry their own Claude Max or higher-tier subscription for their operators; the venture does not pay the client's subscription. Any deviation from this assumption is flagged explicitly in the engagement scope.
+Both pillars run on the same cost-physics shape: the client carries a Claude Max subscription (currently $100 per month per user) for the thin skill interface on their side, and the venture operates a remote MCP backend on which the instrument's sensitive IP and heavy lifting live (the IP-protection principle in section 1). The Claude Max subscription is the client's; the backend cost — Anthropic API tokens for server-side agent calls, hosting, storage, logging, identity, and audit — is the venture's. Any deviation from the assumption that the client carries their own Claude Max is flagged in the engagement scope.
 
-Under this baseline, a Pillar-1 instrument that runs entirely on the client's Claude side has essentially zero marginal compute cost to the client (they already pay Max) and zero marginal compute cost to the venture (the instrument executes in the client's subscription). The venture's cost base on Pillar 1 is team, KB curation, deployment support, maintenance, and any custom connector engineering — not tokens.
+The two pillars differ in backend operational profile, not in whether there is a backend. Pillar-1 backends are shared multi-tenant infrastructure carrying many instruments; per-engagement compute cost is materially lower than Pillar-2 because the backend is shared, the pipelines are lighter, and the per-run token spend is contained. Pillar-2 backends are bespoke per engagement, with deeper pipelines, regulated-audit overhead, and cross-venture composition — per-engagement compute cost is materially higher.
 
-A Pillar-2 agentic system is different. The client uses their Claude Max for the skill interface, but the backend is infrastructure the venture operates, and the backend consumes Anthropic API tokens per server-side agent call, plus infrastructure costs. ATP's empirical figure is approximately $10 per produced report, which at a typical three-to-four iteration count per usable output yields roughly $30 of compute per delivered user deliverable. This is the reference for the Pillar-2 per-run profile.
+The Pillar-2 reference profile is anchored to ATP: approximately $10 per produced report, with a typical three-to-four iteration count per usable output yielding roughly $30 of compute per delivered user deliverable. The Pillar-1 reference profile is to be measured during pilot deployments; it is expected to be a small fraction of the Pillar-2 profile per equivalent delivered output, given the lighter backend pipelines and the shared infrastructure base, but it is not zero.
 
 ### 7.2 Team salaries
 
@@ -464,13 +481,14 @@ Per-engagement cost lines for a typical Pillar-1 deployment:
 - **Scoping and discovery** — team time, typically five to ten working days depending on complexity and client readiness.
 - **Localisation and instrument customisation** — team time, variable by instrument complexity and client-specific adjustments.
 - **Custom connector engineering** — one-off if the connector is new to the library; near-zero if the connector already exists. Budget at senior-dev-time rate for new connectors.
+- **Backend tenant provisioning** — per-client provisioning on the venture's shared Pillar-1 backend (tenant identity, access policy, audit-log scope, KB version pinning). Standard cost per tenant on top of the shared backend's run-rate.
 - **Client-side integration** — VPN, ERP sandbox, test-data procurement, on-site days. Variable by client; typically absorbed as part of the deployment fee in first engagements.
 - **Training** — deliveries to the client's operators; team time plus training-content development amortised across engagements.
-- **Maintenance and support** — ongoing team time proportional to the number of instruments under maintenance contract and their release cadence.
+- **Maintenance and support** — ongoing team time plus the client's share of shared-backend run-rate; proportional to the number of instruments under maintenance contract and their release cadence.
 
 #### Pillar-1 per-run compute
 
-On the Claude Max baseline, Pillar-1 per-run compute is effectively zero at the margin for the client and zero for the venture. Instrument runs consume the client's Claude Max usage budget; the venture does not bill compute on Pillar 1 unless the instrument uses venture-operated backend components (in which case see Pillar-2 compute).
+Pillar-1 instrument runs consume two compute streams: the client's Claude Max subscription for the thin skill interface (paid by the client as part of their existing subscription), and the venture's backend for the instrument's substance (paid by the venture as part of its operating cost). The Pillar-1 backend is shared multi-tenant infrastructure carrying many instruments; per-run compute cost is materially lower than Pillar 2 — to be measured during pilot deployments, but expected to be a small fraction of the $10/report Pillar-2 reference. The exact figure depends on the instrument's backend pipeline depth, sub-agent fanout, and rendering load.
 
 #### Pillar-2 backend-build engagements
 

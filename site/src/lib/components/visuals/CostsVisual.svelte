@@ -3,20 +3,20 @@
 
 	const strings = {
 		en: {
-			pillar1: 'Pillar 1 · compute',
-			pillar2: 'Pillar 2 · compute',
-			unit1: 'at the margin',
+			pillar1: 'Pillar 1 · backend',
+			pillar2: 'Pillar 2 · backend',
+			unit1: 'per delivered deliverable',
 			unit2: 'per delivered deliverable',
-			note1: "runs in client's Claude Max subscription",
+			note1: 'shared multi-tenant · to be measured in pilot',
 			note2: '~$10 / report × 3× iteration multiplier',
 			vs: 'vs.'
 		},
 		vi: {
-			pillar1: 'Trụ cột 1 · tính toán',
-			pillar2: 'Trụ cột 2 · tính toán',
-			unit1: 'tại biên',
+			pillar1: 'Trụ cột 1 · backend',
+			pillar2: 'Trụ cột 2 · backend',
+			unit1: 'mỗi kết quả giao',
 			unit2: 'mỗi kết quả giao',
-			note1: 'chạy trong gói Claude Max của khách hàng',
+			note1: 'dùng chung đa tenant · đo trong pilot',
 			note2: '~10 USD/báo cáo × hệ số lặp 3×',
 			vs: 'vs.'
 		}
@@ -28,9 +28,10 @@
 <figure class="viz viz--costs" aria-hidden="true">
 	<div class="viz-cost viz-cost--1">
 		<span class="viz-cost__pillar">{s.pillar1}</span>
-		<div class="viz-cost__number">
+		<div class="viz-cost__number viz-cost__number--fraction">
+			<span class="viz-cost__much-less" aria-label="much less than">≪</span>
 			<span class="viz-cost__currency">$</span>
-			<span class="viz-cost__digits">0</span>
+			<span class="viz-cost__digits">30</span>
 		</div>
 		<span class="viz-cost__unit">{s.unit1}</span>
 		<span class="viz-cost__note">{s.note1}</span>
@@ -116,6 +117,20 @@
 	.viz-cost__digits {
 		font-size: clamp(3.5rem, 8vw, 5rem);
 		letter-spacing: -0.05em;
+	}
+
+	.viz-cost__number--fraction .viz-cost__digits,
+	.viz-cost__number--fraction .viz-cost__currency {
+		opacity: 0.55;
+	}
+
+	.viz-cost__much-less {
+		font-size: clamp(2.6rem, 6vw, 3.6rem);
+		line-height: 1;
+		padding-top: 0.2rem;
+		margin-right: 0.1em;
+		font-weight: 500;
+		letter-spacing: -0.02em;
 	}
 
 	.viz-cost__unit {
